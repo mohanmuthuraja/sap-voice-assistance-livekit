@@ -1,0 +1,17 @@
+# Secret keys - NEVER commit to GitHub!
+.env
+
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
