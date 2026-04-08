@@ -1,6 +1,6 @@
 # Secret keys - NEVER commit to GitHub!
 .env
-
+**/.env
 # Python virtual environment
 venv/
 __pycache__/
